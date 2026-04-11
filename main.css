@@ -29,8 +29,7 @@ tr:nth-child(odd) {
     background-color: #f2f2f2;
 }
 
-.header {
-    background-color: blue;
+div {
+    background-color: darkcyan;
     text-align: right;
-    padding: 10px;
 }
